@@ -6,6 +6,16 @@ To run any practical, copy the contents of the corresponding `app<N>.js` file in
 
 ---
 
+## Prerequisites (Node.js & Windows PowerShell)
+
+1. Install **Node.js** (LTS) from https://nodejs.org/ (this includes `npm` and `npx`).
+2. On Windows, if `npm` or `npx` is blocked by PowerShell script execution policy after installing Node.js, open PowerShell and run:
+   ```powershell
+   Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+   ```
+
+---
+
 ## Initial Practical Setup – React Native (Expo)
 
 Assuming an empty folder is already open in VS Code, open its integrated terminal and execute:
